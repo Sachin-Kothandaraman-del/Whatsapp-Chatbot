@@ -1,0 +1,17 @@
+__pycache__/
+node_modules/
+
+.env
+.wwebjs_auth/
+
+audios/
+images/
+
+.DS_Store
+Thumbs.dbmain.exe
+embeddings.pkl
+user_states.json
+z_sample.py
+~$faq.docx
+cache.db
+*.log
